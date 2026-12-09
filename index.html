@@ -1,9 +1,29 @@
 ---
-layout: default
+layout: minimal
 ---
 
-<div id="site">
-  {% include switch.html %}
-  {% include intro.html %}
-  {% include top-button.html %}
-</div>
+<main>
+  <h1>Akhil Arularasu</h1>
+
+  <section aria-labelledby="currently">
+    <h2 id="currently">Currently:</h2>
+    <ul>
+      <li>software engineer at <a href="https://www.intuit.com/">Intuit</a> in New York City</li>
+      <li class="contact-links">
+        <a href="mailto:{{ site.email }}">Email</a>,
+        <a href="https://www.linkedin.com/in/akhil-arularasu/">LinkedIn</a>,
+        <a href="https://github.com/akhil-arularasu">GitHub</a>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="past">
+    <h2 id="past">Past:</h2>
+    <ul>
+      <li>computer science at <a href="https://www.emory.edu/">Emory University</a>, Robert W. Woodruff Scholar</li>
+      <li>interned at <a href="https://aws.amazon.com/">Amazon Web Services</a>, <a href="https://www.geappliances.com/">GE Appliances</a>, and <a href="https://www.verizon.com/">Verizon</a></li>
+      <li>founded <a href="https://www.trypsync.com/">TrypSync</a>, a campus ridesharing platform</li>
+      <li>researched <a href="https://github.com/akhil-arularasu/Robust-Image-Geolocalization">cross-view image geolocalization</a> at <a href="https://www.crcv.ucf.edu/">UCF's Center for Research in Computer Vision</a></li>
+    </ul>
+  </section>
+</main>
